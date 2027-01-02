@@ -870765,3 +870765,153 @@ timestamp,city,road,current_speed,free_flow_speed,confidence,congestion_ratio
 2027-01-02T13:02:00.811445,Bangalore,Anekal Main Road,39,43,0.799151,0.093
 2027-01-02T13:02:01.116700,Bangalore,Marathahalli-Sarjapur Connector,20,26,1,0.231
 2027-01-02T13:02:01.423607,Bangalore,Iblur Junction Road,26,26,1,0.0
+2027-01-02T13:31:09.889656,Bangalore,MG Road,20,27,1,0.259
+2027-01-02T13:31:10.233274,Bangalore,Brigade Road,21,26,1,0.192
+2027-01-02T13:31:10.539094,Bangalore,Commercial Street,20,27,1,0.259
+2027-01-02T13:31:10.851082,Bangalore,Residency Road,17,27,1,0.37
+2027-01-02T13:31:11.159634,Bangalore,Infantry Road,22,22,1,0.0
+2027-01-02T13:31:11.468614,Bangalore,Cubbon Road,20,29,1,0.31
+2027-01-02T13:31:11.779540,Bangalore,Kasturba Road,20,29,1,0.31
+2027-01-02T13:31:12.079246,Bangalore,Church Street,20,27,1,0.259
+2027-01-02T13:31:12.380313,Bangalore,St Marks Road,17,27,1,0.37
+2027-01-02T13:31:12.689290,Bangalore,Vittal Mallya Road,17,27,1,0.37
+2027-01-02T13:31:12.992623,Bangalore,Richmond Road,28,28,1,0.0
+2027-01-02T13:31:13.295986,Bangalore,Lavelle Road,17,27,1,0.37
+2027-01-02T13:31:13.597740,Bangalore,Museum Road,17,27,1,0.37
+2027-01-02T13:31:13.911030,Bangalore,Palace Road,26,35,1,0.257
+2027-01-02T13:31:14.210674,Bangalore,Sankey Road,20,34,1,0.412
+2027-01-02T13:31:14.514983,Bangalore,Race Course Road,24,24,1,0.0
+2027-01-02T13:31:14.818629,Bangalore,K H Road,17,27,1,0.37
+2027-01-02T13:31:15.116249,Bangalore,Wilson Garden Road,19,28,0.999356,0.321
+2027-01-02T13:31:15.452949,Bangalore,"Double Road, Sirsi Circle",16,29,1,0.448
+2027-01-02T13:31:15.758019,Bangalore,Seshadripuram Main Road,10,21,1,0.524
+2027-01-02T13:31:16.054708,Bangalore,Gandhinagar Main Road,19,25,0.997444,0.24
+2027-01-02T13:31:16.377189,Bangalore,Avenue Road,18,23,0.997225,0.217
+2027-01-02T13:31:16.680441,Bangalore,"Dr Ambedkar Veedhi, Vidhana Soudha",31,43,1,0.279
+2027-01-02T13:31:16.997831,Bangalore,"Sheshadri Road, KSR Station",11,17,1,0.353
+2027-01-02T13:31:17.294219,Bangalore,"Gubbi Thotadappa Road, City Station",11,17,1,0.353
+2027-01-02T13:31:17.600842,Bangalore,"Tank Bund Road, Majestic",24,24,1,0.0
+2027-01-02T13:31:17.907396,Bangalore,"Magrath Road, Garuda Mall",22,27,1,0.185
+2027-01-02T13:31:18.216455,Bangalore,Shanthi Nagar Bus Stand Road,19,25,1,0.24
+2027-01-02T13:31:18.539444,Bangalore,"K G Road, Corporation Circle",33,33,1,0.0
+2027-01-02T13:31:18.839515,Bangalore,City Market Road,18,23,0.997225,0.217
+2027-01-02T13:31:19.140968,Bangalore,Chickpet Main Road,18,23,0.997225,0.217
+2027-01-02T13:31:19.473297,Bangalore,Nagarathpet Road,44,51,0.961825,0.137
+2027-01-02T13:31:19.786212,Bangalore,Lalbagh Siddapura Road,24,30,1,0.2
+2027-01-02T13:31:20.098655,Bangalore,Adugodi Main Road,21,26,1,0.192
+2027-01-02T13:31:20.398151,Bangalore,Hebbal Flyover,31,47,1,0.34
+2027-01-02T13:31:20.704981,Bangalore,Yeshwanthpur Circle,21,31,1,0.323
+2027-01-02T13:31:21.013529,Bangalore,Tumkur Road,28,35,1,0.2
+2027-01-02T13:31:21.325081,Bangalore,Malleshwaram Sampige Road,17,25,1,0.32
+2027-01-02T13:31:21.643745,Bangalore,Rajajinagar Main Road,23,33,1,0.303
+2027-01-02T13:31:21.945654,Bangalore,RT Nagar Main Road,31,43,1,0.279
+2027-01-02T13:31:22.252898,Bangalore,Hennur Road,15,22,1,0.318
+2027-01-02T13:31:22.563197,Bangalore,Thanisandra Main Road,19,25,0.996455,0.24
+2027-01-02T13:31:22.860583,Bangalore,Bagalur Main Road,20,28,1,0.286
+2027-01-02T13:31:23.163128,Bangalore,"Bellary Road NH44, Airport Approach",29,29,1,0.0
+2027-01-02T13:31:23.492253,Bangalore,Kempegowda International Airport Road,37,37,0.951427,0.0
+2027-01-02T13:31:23.790646,Bangalore,Jalahalli Road,31,39,1,0.205
+2027-01-02T13:31:24.090333,Bangalore,Vidyaranyapura Main Road,23,34,0.999378,0.324
+2027-01-02T13:31:24.396644,Bangalore,New BEL Road,21,31,1,0.323
+2027-01-02T13:31:24.699614,Bangalore,HMT Main Road,22,29,1,0.241
+2027-01-02T13:31:25.009773,Bangalore,Sanjaynagar Main Road,31,47,1,0.34
+2027-01-02T13:31:25.310499,Bangalore,Sadashivanagar Main Road,19,19,1,0.0
+2027-01-02T13:31:25.615802,Bangalore,Yelahanka Main Road,31,38,1,0.184
+2027-01-02T13:31:25.918890,Bangalore,Yelahanka New Town Road,27,33,1,0.182
+2027-01-02T13:31:26.214026,Bangalore,Doddaballapur Road,29,35,1,0.171
+2027-01-02T13:31:26.523084,Bangalore,Hebbal-Nagawara ORR,19,25,0.996455,0.24
+2027-01-02T13:31:26.839534,Bangalore,Nagawara Main Road,19,25,0.996455,0.24
+2027-01-02T13:31:27.145004,Bangalore,Manyata Tech Park Road,26,26,1,0.0
+2027-01-02T13:31:27.478993,Bangalore,Peenya Main Road,16,24,0.983078,0.333
+2027-01-02T13:31:27.777059,Bangalore,Peenya Industrial Road,25,25,1,0.0
+2027-01-02T13:31:28.077566,Bangalore,Nelamangala Road NH48,23,33,0.983994,0.303
+2027-01-02T13:31:28.375652,Bangalore,Dasarahalli Main Road,20,26,0.99383,0.231
+2027-01-02T13:31:28.677765,Bangalore,ISKCON Hare Krishna Hill Road,23,33,1,0.303
+2027-01-02T13:31:28.977058,Bangalore,Kammanahalli Main Road,14,22,0.99226,0.364
+2027-01-02T13:31:29.287417,Bangalore,Banaswadi Main Road,16,27,0.998234,0.407
+2027-01-02T13:31:29.595973,Bangalore,HBR Layout Main Road,17,23,0.99,0.261
+2027-01-02T13:31:29.904338,Bangalore,Kalyan Nagar Main Road,11,20,1,0.45
+2027-01-02T13:31:30.214728,Bangalore,Horamavu Main Road,24,29,1,0.172
+2027-01-02T13:31:30.523200,Bangalore,"100 Feet Road, Indiranagar",14,22,1,0.364
+2027-01-02T13:31:30.823691,Bangalore,CMH Road,14,22,1,0.364
+2027-01-02T13:31:31.134782,Bangalore,Domlur Road,28,35,1,0.2
+2027-01-02T13:31:31.436075,Bangalore,Old Airport Road,28,35,1,0.2
+2027-01-02T13:31:31.742825,Bangalore,"Outer Ring Road, Marathahalli",28,35,1,0.2
+2027-01-02T13:31:32.052064,Bangalore,Whitefield Main Road,22,31,1,0.29
+2027-01-02T13:31:32.359652,Bangalore,Varthur Road,18,27,0.999617,0.333
+2027-01-02T13:31:32.677841,Bangalore,KR Puram Main Road,40,52,0.997307,0.231
+2027-01-02T13:31:32.985770,Bangalore,Old Madras Road towards Hoskote,21,30,0.988876,0.3
+2027-01-02T13:31:33.297231,Bangalore,Hoskote Road,31,40,0.816314,0.225
+2027-01-02T13:31:33.603258,Bangalore,ITPL Main Road,22,30,0.98415,0.267
+2027-01-02T13:31:33.908324,Bangalore,Kadugodi Main Road,22,22,1,0.0
+2027-01-02T13:31:34.226758,Bangalore,Panathur Main Road,18,27,1,0.333
+2027-01-02T13:31:34.548489,Bangalore,Bellandur Main Road,26,26,1,0.0
+2027-01-02T13:31:34.848909,Bangalore,"Outer Ring Road, Bellandur-Marathahalli",22,26,0.999935,0.154
+2027-01-02T13:31:35.151452,Bangalore,Tin Factory Junction,45,54,0.998021,0.167
+2027-01-02T13:31:35.450302,Bangalore,Ramamurthy Nagar Main Road,24,24,1,0.0
+2027-01-02T13:31:35.752238,Bangalore,CV Raman Nagar Main Road,17,24,0.994432,0.292
+2027-01-02T13:31:36.057465,Bangalore,Cambridge Layout Road,14,21,1,0.333
+2027-01-02T13:31:36.362717,Bangalore,HAL 2nd Stage Road,28,28,1,0.0
+2027-01-02T13:31:36.665844,Bangalore,Jeevanbheemanagar Main Road,28,35,1,0.2
+2027-01-02T13:31:36.980244,Bangalore,Vimanapura Main Road,30,36,1,0.167
+2027-01-02T13:31:37.278955,Bangalore,Konena Agrahara Main Road,27,27,1,0.0
+2027-01-02T13:31:37.587507,Bangalore,Devarabeesanahalli Road,26,26,1,0.0
+2027-01-02T13:31:37.888510,Bangalore,Kundalahalli Main Road,34,41,1,0.171
+2027-01-02T13:31:38.198315,Bangalore,Kadubeesanahalli Main Road,18,27,1,0.333
+2027-01-02T13:31:38.495990,Bangalore,"Phoenix Marketcity Road, Mahadevapura",21,30,0.993871,0.3
+2027-01-02T13:31:38.793365,Bangalore,Ejipura Main Road,18,27,1,0.333
+2027-01-02T13:31:39.110553,Bangalore,Jayanagar 4th Block,11,18,1,0.389
+2027-01-02T13:31:39.410850,Bangalore,JP Nagar,15,23,1,0.348
+2027-01-02T13:31:39.714384,Bangalore,Bannerghatta Road,21,27,1,0.222
+2027-01-02T13:31:40.057463,Bangalore,Hosur Road,19,28,0.999356,0.321
+2027-01-02T13:31:40.359598,Bangalore,"80 Feet Road, Koramangala",21,26,1,0.192
+2027-01-02T13:31:40.670389,Bangalore,HSR Layout 27th Main,43,43,1,0.0
+2027-01-02T13:31:40.976875,Bangalore,Electronic City Main Road,25,25,1,0.0
+2027-01-02T13:31:41.279123,Bangalore,Bommanahalli Main Road,18,24,0.951023,0.25
+2027-01-02T13:31:41.590101,Bangalore,Silk Board Junction,21,26,1,0.192
+2027-01-02T13:31:41.884461,Bangalore,BTM Layout Main Road,22,30,1,0.267
+2027-01-02T13:31:42.196268,Bangalore,Banashankari Main Road,30,36,1,0.167
+2027-01-02T13:31:42.499234,Bangalore,Kanakapura Road,20,28,1,0.286
+2027-01-02T13:31:42.804528,Bangalore,Uttarahalli Main Road,16,24,1,0.333
+2027-01-02T13:31:43.107965,Bangalore,"Bull Temple Road, Basavanagudi",21,30,1,0.3
+2027-01-02T13:31:43.423711,Bangalore,Gandhi Bazaar Main Road,21,30,1,0.3
+2027-01-02T13:31:43.729852,Bangalore,RV Road,17,29,0.987854,0.414
+2027-01-02T13:31:44.035684,Bangalore,"NICE Road, South",25,31,1,0.194
+2027-01-02T13:31:44.339248,Bangalore,Mysore Road,46,52,0.997059,0.115
+2027-01-02T13:31:44.635700,Bangalore,Magadi Road,7,17,0.99,0.588
+2027-01-02T13:31:44.944518,Bangalore,Vijayanagar Main Road,16,20,1,0.2
+2027-01-02T13:31:45.243638,Bangalore,Nagarbhavi Main Road,20,30,0.997765,0.333
+2027-01-02T13:31:45.575927,Bangalore,Kengeri Main Road,44,51,0.961526,0.137
+2027-01-02T13:31:45.889407,Bangalore,Chord Road,13,23,1,0.435
+2027-01-02T13:31:46.190998,Bangalore,Sarjapur Road,30,38,1,0.211
+2027-01-02T13:31:46.487396,Bangalore,Bangalore Palace Approach Road,25,34,1,0.265
+2027-01-02T13:31:46.798067,Bangalore,Cunningham Road,22,30,1,0.267
+2027-01-02T13:31:47.097711,Bangalore,Millers Road,33,33,1,0.0
+2027-01-02T13:31:47.397920,Bangalore,Queens Road,31,42,1,0.262
+2027-01-02T13:31:47.701723,Bangalore,"Cauvery Road, Ulsoor",20,30,1,0.333
+2027-01-02T13:31:48.000560,Bangalore,Ulsoor Lake Road,23,30,1,0.233
+2027-01-02T13:31:48.337052,Bangalore,Assaye Road,19,26,0.996315,0.269
+2027-01-02T13:31:48.652537,Bangalore,Trinity Circle Road,21,28,0.999581,0.25
+2027-01-02T13:31:48.953009,Bangalore,Langford Road,21,26,1,0.192
+2027-01-02T13:31:49.255111,Bangalore,"Hosur Road, Bommasandra",38,48,0.995968,0.208
+2027-01-02T13:31:49.554414,Bangalore,Attibele Road,25,33,0.855792,0.242
+2027-01-02T13:31:49.876349,Bangalore,Begur Main Road,20,26,0.974103,0.231
+2027-01-02T13:31:50.185720,Bangalore,Hulimavu Main Road,20,30,0.988692,0.333
+2027-01-02T13:31:50.511878,Bangalore,Bilekahalli Main Road,24,34,0.991998,0.294
+2027-01-02T13:31:50.828366,Bangalore,Arekere Main Road,24,34,0.991998,0.294
+2027-01-02T13:31:51.146475,Bangalore,"Kanakapura Main Road, Konanakunte",26,35,0.995747,0.257
+2027-01-02T13:31:51.442405,Bangalore,Vasanthapura Main Road,25,30,0.998822,0.167
+2027-01-02T13:31:51.779097,Bangalore,Ideal Homes Township Road,24,36,1,0.333
+2027-01-02T13:31:52.078731,Bangalore,RR Nagar Main Road,18,28,1,0.357
+2027-01-02T13:31:52.384523,Bangalore,Bapuji Nagar Main Road,16,21,0.909997,0.238
+2027-01-02T13:31:52.697597,Bangalore,Basaveshwaranagar Main Road,18,31,1,0.419
+2027-01-02T13:31:53.022281,Bangalore,Kamakshipalya Main Road,31,39,1,0.205
+2027-01-02T13:31:53.342813,Bangalore,Laggere Main Road,30,36,1,0.167
+2027-01-02T13:31:53.655256,Bangalore,Goraguntepalya Junction Road,31,39,1,0.205
+2027-01-02T13:31:53.948447,Bangalore,Byatarayanapura Main Road,27,30,1,0.1
+2027-01-02T13:31:54.253487,Bangalore,Jakkur Main Road,30,30,1,0.0
+2027-01-02T13:31:54.552555,Bangalore,Hebbagodi Main Road,31,31,1,0.0
+2027-01-02T13:31:54.849686,Bangalore,Chandapura Main Road,21,32,1,0.344
+2027-01-02T13:31:55.163360,Bangalore,Anekal Main Road,38,42,0.826096,0.095
+2027-01-02T13:31:55.468193,Bangalore,Marathahalli-Sarjapur Connector,21,26,1,0.192
+2027-01-02T13:31:55.782340,Bangalore,Iblur Junction Road,26,26,1,0.0
